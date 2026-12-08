@@ -1,0 +1,2 @@
+AIM:Write a program to evaluate each of the following equations. (i) V =
+u + at. (ii) S = ut+1/2at2 (iii) T=2*a+vb+9c (iv) H=vb2+p2
