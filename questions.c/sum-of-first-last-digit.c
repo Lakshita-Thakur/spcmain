@@ -1,0 +1,10 @@
+// input=1234...output=5
+#include <stdio.h>
+int main(){
+    int n,a,b;
+    scanf("%d",&n);
+    a=n%10;
+    b=(n/1000);
+    printf("%d",a+b);
+    return 0;
+}

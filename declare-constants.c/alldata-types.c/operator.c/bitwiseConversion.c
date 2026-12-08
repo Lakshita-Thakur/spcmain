@@ -1,0 +1,1 @@
+// right shift left shift or and xor , webphplearn.com
